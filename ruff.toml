@@ -1,0 +1,9 @@
+required-version = "==0.17.5"
+target-version = "py39"
+cache-dir = "~/Library/Caches/Desktop-Keeper/ruff"
+
+[lint.per-file-ignores]
+# Retain the existing annotations while supporting Python 3.9.
+"Desktop-Keeper.py" = ["UP006", "UP035", "UP045"]
+# Preserve explicit nesting where tests exercise exception and cleanup scopes.
+"tests/test_desktop_keeper.py" = ["SIM117"]

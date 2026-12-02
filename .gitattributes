@@ -1,0 +1,11 @@
+.DS_Store export-ignore
+**/.DS_Store export-ignore
+.gitattributes export-ignore
+ruff.toml export-ignore
+.github export-ignore
+.github/** export-ignore
+CONTRIBUTING.md export-ignore
+docs export-ignore
+docs/** export-ignore
+tests export-ignore
+tests/** export-ignore
